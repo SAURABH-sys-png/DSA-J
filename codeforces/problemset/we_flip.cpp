@@ -1,5 +1,6 @@
 #include <bits/stdc++.h>
 #include <cmath>
+#include <iterator>
 using namespace std;
 #define ll long long
 
@@ -9,26 +10,24 @@ void oslve() {
   vector<ll> arr(n);
   for (auto &x : arr)
     cin >> x;
-  ll ans = 0;
-  vector<ll> res_vec;
-  for (ll i = 0; i < n; i++) {
-    if (i == 0) {
-      ans++;
-      res_vec.push_back(1);
-    }
-    if (arr[i] > 0 && i > 0) {
-      ans += 2;
-      res_vec.push_back(i + 1);
-      res_vec.push_back(i);
-    }
+  ll lor = 0;
 
-    cout << ans << '\n';
-    for (auto &x : res_vec) {
-      cout << x << ' ';
-    }
+  vector<ll> ans;
 
-    cout << endl;
+  for (ll i = n - 1; i >= 0; i--) {
+    if (lor == 1)
+      arr[i] = -arr[i];
+    if (arr[i] > 0) {
+      ans.push_back(i);
+      lor ^= 1;
+    }
   }
+
+  cout << ans.size() << '\n';
+  for (auto &x : ans) {
+    cout << x + 1 << ' ';
+  }
+  cout << '\n';
 }
 
 int main() {
