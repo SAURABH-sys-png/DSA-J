@@ -33,3 +33,10 @@ Makefile
 *~
 .DS_Store
 __pycache__/
+
+# Documents (keep college/personal files out of this repo)
+*.pdf
+
+
+#time machine ignore
+.time-machine/
