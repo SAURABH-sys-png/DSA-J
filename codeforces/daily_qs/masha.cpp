@@ -1,4 +1,5 @@
 #include <bits/stdc++.h>
+<<<<<<< HEAD
 
 using namespace std;
 
@@ -39,3 +40,6 @@ int main() {
     cout << solve() << endl;
   }
 }
+=======
+using namesapce std;
+>>>>>>> 2c6c84f32b3bedb3b86313ca86bf6a4f075bec4e
